@@ -1,0 +1,22 @@
+.loader.simple-loader {
+    background-color: white;
+    height: 100%;
+    width: 100%;
+    position: fixed;
+    display: flex; /* enable flexbox */
+    justify-content: center; /* horizontal center */
+    align-items: center; /* vertical center */
+    overflow: hidden !important;
+    right: 0px;
+    z-index: 1250;
+}
+
+.loader-body { 
+    background-size: 20%;
+    width: auto;
+    height: auto;
+    position: relative;
+}
+.loader-body img {
+    max-width: 200px; /* optional: adjust size */
+}

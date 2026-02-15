@@ -1,0 +1,109 @@
+.side-panel-container {
+  width: 250px; /* Adjust the width as needed */
+  height: 100vh;
+  background-color: #f7f9fc; /* Light gray background */
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-right: 1px solid #e0e6ed;
+}
+
+.top-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40px;
+  padding: 0 20px;
+}
+
+.logo-image {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+}
+
+.app-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+.main-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+.main-nav li {
+  margin-bottom: 5px;
+}
+
+.main-nav a {
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  color: #555;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.2s, color 0.2s;
+  border-left: 4px solid transparent;
+}
+
+.main-nav a:hover {
+  background-color: #e8f0fe;
+  color: #0047ab;
+}
+
+.main-nav a.active {
+  background-color: #e8f0fe;
+  color: #0047ab;
+  border-left-color: #0047ab;
+}
+
+.main-nav span {
+  margin-left: 15px;
+}
+
+/* Icon placeholders (replace with your actual icon font or SVG) */
+.icon-dashboard, .icon-reports, .icon-alerts, .icon-profile, .icon-logout {
+  width: 24px;
+  height: 24px;
+  /* Example for an SVG or font icon */
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: inline-block;
+}
+
+.bottom-section {
+  padding: 0 20px;
+  margin-bottom: 20px;
+}
+
+.profile-link, .logout-link {
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+  color: #555;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.profile-link:hover, .logout-link:hover {
+  color: #0047ab;
+}
+
+.profile-link {
+  margin-bottom: 10px;
+}
+
+.profile-link span, .logout-link span {
+  margin-left: 15px;
+}

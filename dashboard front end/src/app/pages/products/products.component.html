@@ -1,0 +1,418 @@
+<!-- loader Start -->
+<div *ngIf="loading">
+   <div class="loader simple-loader">
+      <div class="loader-body">
+         <img src="../../../assets/loader2.gif">
+      </div>
+   </div>
+</div>
+<!-- loader END -->
+<aside class="sidebar sidebar-default sidebar-white sidebar-base navs-rounded-all ">
+   <div class="sidebar-header d-flex align-items-center justify-content-start">
+      <!--Logo start-->
+      <div class="logo-main">
+         <div class="logo-normal">
+            <img class="img-fluid" src="assets/images1/yoorsensLogo-removebg2.png" alt="Logo">
+         </div>
+      </div>
+   </div>
+   <div class="sidebar-header d-flex align-items-center justify-content-start">
+      <nav class="nav navbar navbar-expand-xl navbar-light iq-navbar">
+         <div class="container-fluid navbar-inner">
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+               <ul class="mb-2 navbar-nav ms-auto align-items-center navbar-list mb-lg-0">
+
+                  <li class="nav-item dropdown custom-drop">
+                     <a class="py-0 nav-link d-flex flex-column text-center" href="#" id="navbarDropdown" role="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+
+                        <img src="../../../assets/avatar1.png" alt="User-Profile"
+                           class="theme-color-default-img img-fluid avatar avatar-50 avatar-rounded">
+
+                        <div class="caption mt-2">
+                           <h6 class="mb-0 caption-title">Micro Services</h6>
+                           <p class="mb-0 caption-sub-title">{{user}}</p>
+                        </div>
+                     </a>
+
+
+                     <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item" href="../dashboard/app/user-profile.html">Profile</a></li>
+                        <li><a class="dropdown-item" href="../dashboard/app/user-privacy-setting.html">Privacy
+                              Setting</a>
+                        </li>
+                        <li>
+                           <hr class="dropdown-divider">
+                        </li>
+                        <li><a class="dropdown-item" href="../dashboard/auth/sign-in.html">Logout</a></li>
+                     </ul>
+                  </li>
+
+               </ul>
+            </div>
+         </div>
+      </nav>
+   </div>
+
+
+
+   <div class="sidebar-body pt-0 data-scrollbar">
+      <div class="sidebar-list">
+         <!-- Sidebar Menu Start -->
+         <ul class="navbar-nav iq-main-menu" id="sidebar-menu">
+            <li class="nav-item">
+               <a class="nav-link " (click)="navigateToDashboard()" data-analytics-event="dashboard_nav_click">
+                  <i class="icon">
+                     <svg width="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="icon-20">
+                        <path opacity="0.4"
+                           d="M16.0756 2H19.4616C20.8639 2 22.0001 3.14585 22.0001 4.55996V7.97452C22.0001 9.38864 20.8639 10.5345 19.4616 10.5345H16.0756C14.6734 10.5345 13.5371 9.38864 13.5371 7.97452V4.55996C13.5371 3.14585 14.6734 2 16.0756 2Z"
+                           fill="currentColor"></path>
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                           d="M4.53852 2H7.92449C9.32676 2 10.463 3.14585 10.463 4.55996V7.97452C10.463 9.38864 9.32676 10.5345 7.92449 10.5345H4.53852C3.13626 10.5345 2 9.38864 2 7.97452V4.55996C2 3.14585 3.13626 2 4.53852 2ZM4.53852 13.4655H7.92449C9.32676 13.4655 10.463 14.6114 10.463 16.0255V19.44C10.463 20.8532 9.32676 22 7.92449 22H4.53852C3.13626 22 2 20.8532 2 19.44V16.0255C2 14.6114 3.13626 13.4655 4.53852 13.4655ZM19.4615 13.4655H16.0755C14.6732 13.4655 13.537 14.6114 13.537 16.0255V19.44C13.537 20.8532 14.6732 22 16.0755 22H19.4615C20.8637 22 22 20.8532 22 19.44V16.0255C22 14.6114 20.8637 13.4655 19.4615 13.4655Z"
+                           fill="currentColor"></path>
+                     </svg>
+                  </i>
+                  <span class="item-name">Dashboard</span>
+               </a>
+            </li>
+            <li class="nav-item">
+               <a class="nav-link active" (click)="navigateToProduct()" data-analytics-event="product_nav_click">
+                  <i class="icon">
+                     <svg class="icon-20" width="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                           d="M7.7688 8.71387H16.2312C18.5886 8.71387 20.5 10.5831 20.5 12.8885V17.8254C20.5 20.1308 18.5886 22 16.2312 22H7.7688C5.41136 22 3.5 20.1308 3.5 17.8254V12.8885C3.5 10.5831 5.41136 8.71387 7.7688 8.71387ZM11.9949 17.3295C12.4928 17.3295 12.8891 16.9419 12.8891 16.455V14.2489C12.8891 13.772 12.4928 13.3844 11.9949 13.3844C11.5072 13.3844 11.1109 13.772 11.1109 14.2489V16.455C11.1109 16.9419 11.5072 17.3295 11.9949 17.3295Z"
+                           fill="currentColor"></path>
+                        <path opacity="0.4"
+                           d="M17.523 7.39595V8.86667C17.1673 8.7673 16.7913 8.71761 16.4052 8.71761H15.7447V7.39595C15.7447 5.37868 14.0681 3.73903 12.0053 3.73903C9.94257 3.73903 8.26594 5.36874 8.25578 7.37608V8.71761H7.60545C7.20916 8.71761 6.83319 8.7673 6.47754 8.87661V7.39595C6.4877 4.41476 8.95692 2 11.985 2C15.0537 2 17.523 4.41476 17.523 7.39595Z"
+                           fill="currentColor"></path>
+                     </svg>
+                  </i>
+                  <span class="item-name">Products</span>
+               </a>
+            </li>
+         </ul>
+         <!-- Sidebar Menu End -->
+      </div>
+   </div>
+   <div class="sidebar-footer"></div>
+</aside>
+<main class="main-content" style="background-color: white !important;">
+   <div class="position-relative iq-banner">
+      <!--Nav Start-->
+      <!-- <nav class="nav navbar navbar-expand-xl navbar-light iq-navbar">
+   <div class="container-fluid navbar-inner">
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+         <ul class="mb-2 navbar-nav ms-auto align-items-center navbar-list mb-lg-0">
+            
+            <li class="nav-item dropdown custom-drop">
+               <a class="py-0 nav-link d-flex align-items-center" href="#" 
+                  id="navbarDropdown" role="button"
+                  data-bs-toggle="dropdown" aria-expanded="false">
+
+                  <img src="../../../assets/avatar1.png" alt="User-Profile"
+                     class="theme-color-default-img img-fluid avatar avatar-50 avatar-rounded">
+
+                  <div class="caption ms-3 d-none d-md-block">
+                     <h6 class="mb-0 caption-title">Micro Services</h6>
+                     <p class="mb-0 caption-sub-title">{{user}}</p>
+                  </div>
+               </a>
+
+               <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+                  <li><a class="dropdown-item" href="../dashboard/app/user-profile.html">Profile</a></li>
+                  <li><a class="dropdown-item" href="../dashboard/app/user-privacy-setting.html">Privacy Setting</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="../dashboard/auth/sign-in.html">Logout</a></li>
+               </ul>
+            </li>
+
+         </ul>
+      </div>
+   </div>
+</nav> -->
+
+      <div class="iq-navbar-header" style="height: 130px;">
+         <div class="container-fluid iq-container" style="background-image: url('../../../assets/top-header.png');  
+            background-size: cover;        
+            background-position: center;  
+            background-repeat: no-repeat;
+            height:107%;
+            ">
+            <div class="row">
+               <div class="col-md-12">
+                  <div class="flex-wrap d-flex justify-content-between align-items-center">
+                     <div>
+                        <div class="business-header">
+                           <h1>Business leaders,</h1>
+                           <p>The Yoorsense Analytics System will deliver a powerful, flexible, and efficient way
+                              for
+                              businesses to monitor and understand user behavior.
+                           </p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>>
+      </div>
+      <!-- Nav Header Component End -->
+      <!--Nav End-->
+   </div>
+
+   <!-- Products Cards        -->
+   <div class="container-fluid content-inner mt-n5 py-0">
+      <div class="row justify-content-start">
+         <div class="EBOND-card col-12 col-sm-6 col-lg-3" *ngFor="let p of productsSummary">
+            <div class="frame">
+               <div class="widget">
+                  <div class="title">
+                     <div class="div">
+                        <div class="text-wrapper">{{ p.product }}</div>
+                     </div>
+                     <div class="text-wrapper-2">Total Policies</div>
+                  </div>
+
+                  <div class="frame-2">
+                     <!-- Day -->
+                     <div class="frame-3">
+                        <div class="img-wrapper"><i class="fa-solid fa-calendar-day"></i></div>
+                        <div class="frame-4">
+                           <ng-container *ngIf="p.loadingToday; else showDayBlock">
+                              <!-- Spinner replaces the whole block -->
+                              <div class="day-value d-flex flex-column align-items-center">
+                                 <i class="fa-solid fa-spinner fa-spin fa-1x text-primary"></i>
+                              </div>
+                           </ng-container>
+
+                           <ng-template #showDayBlock>
+                              <div class="day-value d-flex flex-column align-items-center">
+                                 <div class="text-wrapper-3">Day</div>
+                                 <div class="text-wrapper-4">{{ p.today }}</div>
+                              </div>
+                           </ng-template>
+                        </div>
+                     </div>
+
+
+                     <!-- Week -->
+                     <div class="frame-5">
+                        <div class="img-wrapper"><i class="fa-solid fa-calendar-week"></i></div>
+                        <div class="frame-4">
+                           <ng-container *ngIf="p.loadingWeek; else showWeekBlock">
+                              <!-- Spinner replaces the whole Week block -->
+                              <div class="week-value d-flex flex-column align-items-center">
+                                 <i class="fa-solid fa-spinner fa-spin fa-1x text-primary"></i>
+                              </div>
+                           </ng-container>
+
+                           <ng-template #showWeekBlock>
+                              <div class="week-value d-flex flex-column align-items-center">
+                                 <div class="text-wrapper-3">Week</div>
+                                 <div class="text-wrapper-4">{{ p.this_week }}</div>
+                              </div>
+                           </ng-template>
+                        </div>
+                     </div>
+
+
+                     <!-- Month -->
+                     <div class="frame-6">
+                        <div class="img-wrapper"><i class="fa-solid fa-calendar-days"></i></div>
+                        <div class="frame-4">
+                           <ng-container *ngIf="p.loadingMonth; else showMonthBlock">
+                              <!-- Spinner replaces Month + value -->
+                              <div class="month-value d-flex flex-column align-items-center">
+                                 <i class="fa-solid fa-spinner fa-spin fa-1x text-primary"></i>
+                              </div>
+                           </ng-container>
+
+                           <ng-template #showMonthBlock>
+                              <div class="month-value d-flex flex-column align-items-center">
+                                 <div class="text-wrapper-3">Month</div>
+                                 <div class="text-wrapper-4">{{ p.this_month }}</div>
+                              </div>
+                           </ng-template>
+                        </div>
+                     </div>
+
+                     <!-- Year -->
+                     <div class="frame-6">
+                        <div class="img-wrapper"><i class="fa-solid fa-calendar"></i></div>
+                        <div class="frame-4">
+                           <ng-container *ngIf="p.loadingYear; else showYearBlock">
+                              <!-- Spinner replaces Year + value -->
+                              <div class="year-value d-flex flex-column align-items-center">
+                                 <i class="fa-solid fa-spinner fa-spin fa-1x text-primary"></i>
+                              </div>
+                           </ng-container>
+
+                           <ng-template #showYearBlock>
+                              <div class="year-value d-flex flex-column align-items-center">
+                                 <div class="text-wrapper-3">Year</div>
+                                 <div class="text-wrapper-4">{{ p.this_year }}</div>
+                              </div>
+                           </ng-template>
+                        </div>
+                     </div>
+
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+
+      <!-- Row 2: Grafana iframe -->
+      <div class="row mb-3">
+         <div class="col-md-12 mb-12">
+            <div class="shadow-sm rounded-3 p-2 pb-0">
+               <div class="col mb-3">
+                  <iframe [src]="grafanaUrl | safeUrl" width="100%" height="300" frameborder="0"
+                     style="border:none; display:block;">
+                  </iframe>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+
+
+
+
+   <!-- Active/ Pending Policy details       -->
+
+   <div class="container-fluid content-inner mt-n9 py-0">
+      <div class="row justify-content-start card p-4">
+         <div class="row align-items-center mb-3">
+            <div class="col-auto">
+               <label for="productSelect" class="fw-bold" style="color: #3a57e8;">Product</label>
+            </div>
+            <div class="col-auto product-col">
+               <select class="form-select form-select-sm rounded-3" [(ngModel)]="selectedProduct"
+                  (change)="selectedProductdisplay()" style="color:black !important">
+                  <option value="SME">Small and Medium Enterprises</option>
+                  <option value="PA">Accident Protect</option>
+                  <!-- <option value="EBOND">Accident Protect</option> -->
+               </select>
+            </div>
+         </div>
+
+         <!-- Row for accordion sections -->
+         <div class="row">
+            <div class="col-md-6">
+               <h6 class="fw-bold text-primary mb-2">Active Policies</h6>
+
+               <div *ngIf="monthLoading === -1" class="text-center py-5 w-100">
+                  <i class="fa-solid fa-spinner fa-spin fa-2x text-primary"></i>
+               </div>
+
+               <div class="accordion" id="accordionActive" *ngIf="monthLoading !== -1">
+                  <div *ngFor="let monthName of months; let i = index" class="accordion-item">
+                     <h4 class="accordion-header" id="headingActive{{i}}">
+                        <button class="accordion-button" [class.collapsed]="expandedMonth !== (i+1)" type="button"
+                           (click)="toggleMonth(i+1)">
+                           {{monthName}}
+                        </button>
+                     </h4>
+                     <div [id]="'collapseActive' + i" class="accordion-collapse collapse"
+                        [class.show]="expandedMonth === (i+1)">
+                        <div class="accordion-body">
+                           <div *ngFor="let policy of getMonthPolicies(i+1)" style="color: black;">
+                              <strong>{{policy.product}}: {{policy.active_policies}} Active</strong>
+                              <ul class="policy-list">
+                                 <li *ngFor="let pno of policy.active_policy_nos"
+                                    class="d-flex align-items-center justify-content-between ">
+                                    <span class="form-select-sm">{{pno}}</span>
+                                    <div class="d-flex align-items-center">
+                                       <span *ngIf="copiedPolicies.has(pno)" class="ms-2 small"
+                                          style="color:#6c757d">Copied!</span>
+                                       <i class="fa-solid fa-copy copy-icon form-select-sm" style="color:#6c757d"
+                                          (click)="copyToClipboard(pno)"></i>
+                                    </div>
+                                 </li>
+                              </ul>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+               </div>
+            </div>
+
+            <div class="col-md-6">
+               <h6 class="fw-bold  mb-2" style="color: #cb7f23;">Pending Policies</h6>
+
+               <div *ngIf="monthLoading === -1" class="text-center py-5 w-100">
+                  <i class="fa-solid fa-spinner fa-spin fa-2x " style="color: #cb7f23;"></i>
+               </div>
+               <div class="accordion" id="accordionPending" *ngIf="monthLoading !== -1">
+                  <div *ngFor="let monthName of months; let i = index" class="accordion-item">
+                     <h4 class="accordion-header" id="headingPending{{i}}">
+                        <button class="accordion-button" [class.collapsed]="expandedMonth !== (i+1)" type="button"
+                           (click)="toggleMonth(i+1)">
+                           {{monthName}}
+                        </button>
+                     </h4>
+                     <div [id]="'collapsePending' + i" class="accordion-collapse collapse"
+                        [class.show]="expandedMonth === (i+1)">
+                        <div class="accordion-body">
+                           <div *ngFor="let policy of getMonthPolicies(i+1)" style="color: black;">
+                              <strong>{{policy.product}}: {{policy.pending_policies}} Pending</strong>
+                              <ul class="policy-list">
+                                 <li *ngFor="let pno of policy.pending_policy_nos"
+                                    class="d-flex align-items-center justify-content-between">
+                                    <span class="form-select-sm">{{pno}}</span>
+                                    <div class="d-flex align-items-center">
+                                       <span *ngIf="copiedPolicies.has(pno)" class="ms-2 small"
+                                          style="color:#6c757d">Copied!</span>
+                                       <i class="fa-solid fa-copy copy-icon form-select-sm" style="color:#6c757d"
+                                          (click)="copyToClipboard(pno)"></i>
+                                    </div>
+                                 </li>
+
+                              </ul>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+
+      </div>
+   </div>
+
+
+
+   <!-- Footer Section Start -->
+   <footer class="footer">
+      <div class="footer-body">
+         <ul class="left-panel list-inline mb-0 p-0">
+         </ul>
+         <div class="right-panel">
+            Yoorsense Web Analytics Platform V1.2025
+         </div>
+      </div>
+   </footer>
+   <!-- Footer Section End -->
+</main>
+<!-- Library Bundle Script -->
+<script src="../../../assets/js/core/libs.min.js"></script>
+<!-- External Library Bundle Script -->
+<script src="../../../assets/js/core/external.min.js"></script>
+<!-- Widgetchart Script -->
+<script src="../../../assets/js/charts/widgetcharts.js"></script>
+<!-- mapchart Script -->
+<script src="../../../assets/js/charts/vectore-chart.js"></script>
+<script src="../../../assets/js/charts/dashboard.js"></script>
+<!-- fslightbox Script -->
+<script src="../../../assets/js/plugins/fslightbox.js"></script>
+<!-- Settings Script -->
+<script src="../../../assets/js/plugins/setting.js"></script>
+<!-- Slider-tab Script -->
+<script src="../../../assets/js/plugins/slider-tabs.js"></script>
+<!-- Form Wizard Script -->
+<script src="../../../assets/js/plugins/form-wizard.js"></script>
+<!-- AOS Animation Plugin-->
+<script src="../../../assets/vendor/aos/dist/aos.js"></script>
+<!-- App Script -->
+<script src="../../../assets/js/hope-ui.js" defer></script>

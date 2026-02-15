@@ -1,0 +1,58 @@
+<!-- loader Start -->
+<div *ngIf="loading">
+  <div class="loader simple-loader">
+    <div class="loader-body">
+      <img src="../../../assets/loader2.gif">
+    </div>
+  </div>
+</div>
+
+<div class="ktz-grey-bg ktz-section-100">
+  <section class="ktz-section-">
+    <div class="container">
+      <div class="ktz-login-box-wrapper">
+        <div class="ktz-login-box">
+          <img alt="image" class="logo img-responsive" src="assets/images1/yoorsensLogo-removebg.png" />
+
+          <form *ngIf="!auth2FAEnabled">
+            <div class="form-group">
+              <label class="loglabel text-center w-100 d-block" style="font-size: 26px;">Login</label>
+            </div>
+
+            <!-- User ID -->
+            <div class="form-group">
+              <label class="loglabel" for="emailAddressInput">User ID</label>
+              <span class="input-group-text">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" class="form-control no-border" id="emailAddressInput" placeholder="User Name"
+                  [(ngModel)]="user.userName" name="userName" />
+              </span>
+            </div>
+
+            <!-- Password -->
+            <div class="form-group">
+              <label class="loglabel" for="passwordInput">Password</label>
+              <span class="input-group-text">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" class="form-control no-border" id="passwordInput" placeholder="Password"
+                  [(ngModel)]="user.password" name="password" />
+              </span>
+            </div>
+            <div style="margin-bottom: -13px !important;">
+              <label class="loglabel " style="color: red; font-size:small; margin-top: -10px !important;" for="intermediaryInput">
+                <span class="req-float-left" *ngIf="
+                       loginValidationString !== 'OK'
+                      ">{{loginValidationString}}</span></label>
+            </div>
+
+            <hr />
+            <a class="input-group-text" style="background-color: #0E6AC8; color: white; justify-content: center;"
+              href="javascript:void(0);" (click)="doLogin()">
+              Login
+            </a>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>

@@ -1,0 +1,138 @@
+.ktz-grey-bg {
+  min-height: 100vh;
+  /* Full screen height */
+  display: flex;
+  justify-content: center;
+  /* Horizontal center */
+  align-items: center;
+  /* Vertical center */
+  /* Background image */
+  background: url('/assets/images/top-image.jpg') no-repeat center center fixed;
+  background-size: cover;
+  /* Make image cover full screen */
+}
+
+/* Overlay */
+.ktz-grey-bg::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(196, 201, 227, 0.14);
+  /* Dark overlay, adjust opacity (0.2–0.7) */
+  z-index: 1;
+}
+
+/* Make content sit above the overlay */
+.ktz-grey-bg>* {
+  position: relative;
+  z-index: 2;
+}
+
+.ktz-login-box-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.ktz-login-box {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  // max-width: 550px; /* Increased from 400px to 550px */
+  min-width: 375px;
+  /* Allows responsiveness */
+  text-align: center;
+}
+
+.input-group-text {
+  background-color: #e6e8eb;
+  padding: 0.4rem 1rem;
+  margin-bottom: 20px;
+}
+
+
+.no-border {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.no-border:focus {
+  outline: none;
+  box-shadow: none !important;
+}
+
+.container.shadow {
+  background: #ffffff;
+  border-radius: 7px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  max-width: 420px;
+  padding: 40px 30px;
+  position: relative;
+}
+
+.ktz-login-box-wrapper {
+  width: 100%;
+  text-align: center;
+}
+
+.logo {
+  max-width: 225px;
+  margin-bottom: -35px;
+  margin-top: -56px;
+}
+
+.form-group label.loglabel {
+  font-weight: 600;
+  color: #333;
+  display: block;
+  text-align: left;
+}
+
+.form-control {
+  border-radius: 30px;
+  padding: 1px 15px;
+  transition: border-color 0.3s ease;
+  background-color: #e6e8eb;
+  font-size: 0.8rem;
+}
+
+.form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.4);
+}
+
+.ktz-forgot-pw {
+  display: inline-block;
+  margin-top: 10px;
+  color: #007bff;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.ktz-forgot-pw:hover {
+  text-decoration: underline;
+}
+
+/* Remove Chrome/Edge autofill background */
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0px 1000px white inset;
+  /* change 'white' to your input background color */
+  -webkit-text-fill-color: #000;
+  /* text color */
+  transition: background-color 5000s ease-in-out 0s;
+  /* prevent flash of yellow */
+}
+
+
+.login-button {
+  background-color: #0E6AC8;
+  color: white;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+}

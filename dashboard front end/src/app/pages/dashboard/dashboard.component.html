@@ -1,0 +1,42 @@
+<div class="side-panel-container">
+  <div class="top-section">
+    <div class="logo-area">
+      <img src="assets/images1/yoorsensLogo-removebg.png" alt="Yoorsense Logo" class="logo-image">
+     
+    </div>
+    
+    <nav class="main-nav">
+      <ul>
+        <li>
+          <a routerLink="/dashboard" routerLinkActive="active">
+            <i class="fa-solid fa-house"></i>
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <li>
+          <a routerLink="/reports" routerLinkActive="active">
+            <i class="icon-reports"></i>
+            <span>Reports</span>
+          </a>
+        </li>
+        <li>
+          <a routerLink="/alerts" routerLinkActive="active">
+            <i class="icon-alerts"></i>
+            <span>Alerts</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  
+  <div class="bottom-section">
+    <a routerLink="/profile" routerLinkActive="active" class="profile-link">
+      <i class="icon-profile"></i>
+      <span>Profile</span>
+    </a>
+    <a (click)="logout()" class="logout-link">
+      <i class="icon-logout"></i>
+      <span>Log Out</span>
+    </a>
+  </div>
+</div>

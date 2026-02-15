@@ -1,0 +1,458 @@
+<!-- loader Start -->
+<!-- <div *ngIf="loading">
+  <div class="loader simple-loader">
+    <div class="loader-body">
+      <img src="../../../assets/loader2.gif">
+    </div>
+  </div>
+</div> -->
+
+<!-- loader END -->
+
+<aside class="sidebar sidebar-default sidebar-white sidebar-base navs-rounded-all ">
+  <div class="sidebar-header d-flex align-items-center justify-content-start">
+    <!--Logo start-->
+    <div class="logo-main">
+      <div class="logo-normal">
+        <img class="img-fluid" src="assets/images1/yoorsensLogo-removebg2.png" alt="Logo">
+      </div>
+    </div>
+  </div>
+
+  <div class="sidebar-header d-flex align-items-center justify-content-start">
+    <nav class="nav navbar navbar-expand-xl navbar-light iq-navbar">
+      <div class="container-fluid navbar-inner">
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="mb-2 navbar-nav ms-auto align-items-center navbar-list mb-lg-0">
+
+            <li class="nav-item dropdown custom-drop">
+              <a class="py-0 nav-link d-flex flex-column text-center" href="#" id="navbarDropdown" role="button"
+                data-bs-toggle="dropdown" aria-expanded="false">
+
+                <img src="../../../assets/avatar1.png" alt="User-Profile"
+                  class="theme-color-default-img img-fluid avatar avatar-50 avatar-rounded">
+
+                <div class="caption mt-2">
+                  <h6 class="mb-0 caption-title">Micro Services</h6>
+                  <p class="mb-0 caption-sub-title">{{user}}</p>
+                </div>
+              </a>
+
+
+              <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+                <li><a class="dropdown-item" href="../dashboard/app/user-profile.html">Profile</a></li>
+                <li><a class="dropdown-item" href="../dashboard/app/user-privacy-setting.html">Privacy Setting</a>
+                </li>
+                <li>
+                  <hr class="dropdown-divider">
+                </li>
+                <li><a class="dropdown-item" href="../dashboard/auth/sign-in.html">Logout</a></li>
+              </ul>
+            </li>
+
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+
+  <div class="sidebar-body pt-0 data-scrollbar">
+    <div class="sidebar-list">
+      <!-- Sidebar Menu Start -->
+      <ul class="navbar-nav iq-main-menu" id="sidebar-menu">
+
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" data-analytics-event="dashboard_nav_click">
+            <i class="icon">
+              <svg width="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="icon-20">
+                <path opacity="0.4"
+                  d="M16.0756 2H19.4616C20.8639 2 22.0001 3.14585 22.0001 4.55996V7.97452C22.0001 9.38864 20.8639 10.5345 19.4616 10.5345H16.0756C14.6734 10.5345 13.5371 9.38864 13.5371 7.97452V4.55996C13.5371 3.14585 14.6734 2 16.0756 2Z"
+                  fill="currentColor"></path>
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M4.53852 2H7.92449C9.32676 2 10.463 3.14585 10.463 4.55996V7.97452C10.463 9.38864 9.32676 10.5345 7.92449 10.5345H4.53852C3.13626 10.5345 2 9.38864 2 7.97452V4.55996C2 3.14585 3.13626 2 4.53852 2ZM4.53852 13.4655H7.92449C9.32676 13.4655 10.463 14.6114 10.463 16.0255V19.44C10.463 20.8532 9.32676 22 7.92449 22H4.53852C3.13626 22 2 20.8532 2 19.44V16.0255C2 14.6114 3.13626 13.4655 4.53852 13.4655ZM19.4615 13.4655H16.0755C14.6732 13.4655 13.537 14.6114 13.537 16.0255V19.44C13.537 20.8532 14.6732 22 16.0755 22H19.4615C20.8637 22 22 20.8532 22 19.44V16.0255C22 14.6114 20.8637 13.4655 19.4615 13.4655Z"
+                  fill="currentColor"></path>
+              </svg>
+            </i>
+            <span class="item-name">Dashboard</span>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " (click)="navigateToProduct()" data-analytics-event="product_nav_click">
+            <i class="icon">
+              <svg class="icon-20" width="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M7.7688 8.71387H16.2312C18.5886 8.71387 20.5 10.5831 20.5 12.8885V17.8254C20.5 20.1308 18.5886 22 16.2312 22H7.7688C5.41136 22 3.5 20.1308 3.5 17.8254V12.8885C3.5 10.5831 5.41136 8.71387 7.7688 8.71387ZM11.9949 17.3295C12.4928 17.3295 12.8891 16.9419 12.8891 16.455V14.2489C12.8891 13.772 12.4928 13.3844 11.9949 13.3844C11.5072 13.3844 11.1109 13.772 11.1109 14.2489V16.455C11.1109 16.9419 11.5072 17.3295 11.9949 17.3295Z"
+                  fill="currentColor"></path>
+                <path opacity="0.4"
+                  d="M17.523 7.39595V8.86667C17.1673 8.7673 16.7913 8.71761 16.4052 8.71761H15.7447V7.39595C15.7447 5.37868 14.0681 3.73903 12.0053 3.73903C9.94257 3.73903 8.26594 5.36874 8.25578 7.37608V8.71761H7.60545C7.20916 8.71761 6.83319 8.7673 6.47754 8.87661V7.39595C6.4877 4.41476 8.95692 2 11.985 2C15.0537 2 17.523 4.41476 17.523 7.39595Z"
+                  fill="currentColor"></path>
+              </svg>
+            </i>
+            <span class="item-name">Product</span>
+          </a>
+        </li>
+      </ul>
+      <!-- Sidebar Menu End -->
+    </div>
+  </div>
+  <div class="sidebar-footer"></div>
+</aside>
+
+<main class="main-content" style="background-color: white !important;">
+  <div class="position-relative iq-banner">
+    <!--Nav Start-->
+    <div class="iq-navbar-header" style="height: 130px;">
+      <div class="container-fluid iq-container" style="background-image: url('../../../assets/top-header.png');  
+                                            background-size: cover;        
+                                            background-position: center;  
+                                            background-repeat: no-repeat;
+                                            height:107%;
+                                          ">
+        <div class="row">
+          <div class="col-md-12">
+            <div class="flex-wrap d-flex justify-content-between align-items-top">
+              <div class="business-header">
+                <h1>Business leaders,</h1>
+                <p>The Yoorsense Analytics System will deliver a powerful, flexible, and efficient way
+                  for
+                  businesses to monitor and understand user behavior.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div> <!-- Nav Header Component End -->
+    <!--Nav End-->
+  </div>
+
+  <div class="container-fluid content-inner mt-n5 py-0">
+    <div class=" p-2 shadow-sm card" style=" margin-bottom: 1rem !important; padding: 1.5rem !important;">
+      <!-- Row 1: Product & Frequency -->
+      <div style="padding: 15px; background-color: #f4f5f5; border-radius: 5px;">
+
+        <div class="row align-items-center mb-2">
+          <div class="col-auto" style="width: 158px;">
+            <label for="frequencySelect" class="fw-bold" style="color: #3a57e8;">Main</label>
+          </div>
+          <div class="col-md-9 col-sm-8" *ngIf="!mainShowDateFields">
+            <select id="frequencySelect" class="form-select form-select-sm rounded-3"
+              [(ngModel)]="selectedFrequencyOnMain" (change)="onMainFrequencyChange();"
+              style="color:black !important; max-width: 200px; border: 1px solid #3a57e8;">>
+              <option value="daily">Daily</option>
+              <option value="weekly">Weekly</option>
+              <option value="monthly">Monthly</option>
+              <option value="yearly">Yearly</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row align-items-center mb-2">
+          <div class="col-auto" style="width: 158px;">
+            <label class="fw-bold text-primary" for="advancedFiltersToggle">
+              Advanced Filters
+            </label>
+          </div>
+          <div class="col-md-9 col-sm-8">
+            <div class="form-check form-switch mb-0">
+              <input class="form-check-input" type="checkbox" id="advancedFiltersToggle"
+                (change)="onAdvancedFilterToggle()" [(ngModel)]="mainShowDateFields" style="cursor: pointer;">
+            </div>
+          </div>
+        </div>
+
+        <div *ngIf="mainShowDateFields" class="mt-3 pt-3" style="border-top: 1px solid #dee2e6;">
+
+          <div class="row mb-3 align-items-center">
+            <div class="col-md-1">
+              <label class="fw-bold text-primary">Date</label>
+            </div>
+            <div class="col-md-5">
+              <div class="d-flex align-items-center">
+                <label class="form-label mb-0 me-2 small text-muted">From:</label>
+                <input type="date" class="form-control form-control-sm rounded-3 w-100" [(ngModel)]="fromDateOnMain"
+                  (change)="onMainDateChange()" style="color:black !important;" />
+              </div>
+            </div>
+            <div class="col-md-5">
+              <div class="d-flex align-items-center">
+                <label class="form-label mb-0 me-2 small text-muted">To:</label>
+                <input type="date" class="form-control form-control-sm rounded-3 w-100" [(ngModel)]="toDateOnMain"
+                  (change)="onMainDateChange()" style="color:black !important;" />
+              </div>
+            </div>
+          </div>
+
+          <div class="row align-items-center">
+            <div class="col-md-1">
+              <label class="fw-bold text-primary">Time</label>
+            </div>
+            <div class="col-md-5">
+              <div class="d-flex align-items-center">
+                <label class="form-label mb-0 me-2 small text-muted">From:</label>
+                <input type="time" class="form-control form-control-sm rounded-3 w-100" [(ngModel)]="fromTimeOnMain"
+                  (change)="onMainTimeChange()" style="color:black !important;" />
+              </div>
+            </div>
+            <div class="col-md-5">
+              <div class="d-flex align-items-center">
+                <label class="form-label mb-0 me-2 small text-muted">To:</label>
+                <input type="time" class="form-control form-control-sm rounded-3 w-100" [(ngModel)]="toTimeOnMain"
+                  (change)="onMainTimeChange()" style="color:black !important;" />
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+
+      <div  >
+        <div class="row mb-4">
+        </div>
+      </div>
+
+      <div >
+        <!-- Row 1: Dynamic iframe based on selected bounce Rate  -->
+        <div class="row  ">
+          
+            <div class="col-md-3">
+              <div class="shadow-sm rounded-3 p-2 pb-0">
+                <div class="row  ">
+
+                  <iframe [src]="paQuotetoPolicyConversion | safeUrl" width="250" height="250" frameborder="0"
+                    class="rounded-3" style="border:none; display:block;"></iframe>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3  ">
+              <div class="shadow-sm rounded-3 p-2 pb-0">
+                <div class="row  ">
+
+                  <iframe [src]="smeQuotetoPolicyConversion | safeUrl" width="250" height="250" frameborder="0"
+                    class="rounded-3" style="border:none; display:block;"></iframe>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-3 p-2 mb-4">
+            <div class="shadow-sm rounded-3 d-flex justify-content-center align-items-center"
+              style=" overflow: hidden;">
+              <iframe [src]="totalUnoqueUsers | safeUrl" width="100%" height="0%" frameborder="0" class="rounded-3"
+                style="border:none; display:block;"></iframe>
+            </div>
+          </div> 
+           <div class="col-md-3 p-2 mb-4">
+            <!-- <div class="col  " *ngIf="selectedProduct === 'PA'"> -->
+            <div class="shadow-sm rounded-3  d-flex justify-content-center align-items-center"
+              style=" overflow: hidden;">
+              <iframe [src]="worstBounce | safeUrl" width="100%" height="0%" frameborder="0" class="rounded-3"
+                style="border:none; display:block;"></iframe>
+            </div>
+          </div>
+          
+          
+          <div class="col-md-12 ">
+            <div class="shadow-sm rounded-3 p-2 pb-0">
+              <div class="row mb-4"> 
+                <iframe [src]="peakHours | safeUrl" width="100" height="250" frameborder="0" class="rounded-3"
+                  style="border:none; display:block;"></iframe>
+              </div>
+            </div>
+          </div> 
+        </div>
+        <!-- Row 3 : 3 columns layout -->
+         
+
+        <!-- Row : Two columns layout -->
+         
+      </div>
+
+      <hr class="  " style="border-radius: 27px; border:2px solid;">
+
+      <div class="col-auto">
+        <div style="padding: 15px; background-color: #f4f5f5; border-radius: 5px;">
+
+          <div class="row align-items-center mb-2">
+
+            <div class="col-auto">
+              <label for="productSelect" class="fw-bold" style="color: #3a57e8;">Product</label>
+            </div>
+
+            <div class="col-auto product-col">
+              <select class="form-select form-select-sm rounded-3" [(ngModel)]="selectedProduct"
+                style="color:black !important; border: 1px solid #3a57e8;">
+                <option value="">-Select Product-</option>
+                <option value="SME">Small and Medium Enterprises</option>
+                <option value="PA">Accident Protect</option>
+              </select>
+            </div>
+
+            <div class="col-auto" *ngIf="productShowDateFields==false && selectedProduct">
+              <select id="frequencySelect" class="form-select form-select-sm rounded-3" [(ngModel)]="selectedFrequency"
+                (change)="onFrequencyChange();" style="color:black !important; border: 1px solid #3a57e8;">
+                <option value="daily">Daily</option>
+                <option value="weekly">Weekly</option>
+                <option value="monthly">Monthly</option>
+                <option value="yearly">Yearly</option>
+              </select>
+            </div>
+          </div>
+
+          <div *ngIf="selectedProduct" class="mt-3 pt-3" style="border-top: 1px solid #dee2e6;">
+
+            <div class="row align-items-center mb-3">
+              <div class="col-auto">
+                <label class="fw-bold text-primary me-2" for="advancedFiltersToggle">Advanced Filters</label>
+              </div>
+              <div class="col-auto">
+                <div class="form-check form-switch mb-0">
+                  <input class="form-check-input" type="checkbox" id="advancedFiltersToggle"
+                    [(ngModel)]="productShowDateFields" style="cursor: pointer; border: 1px solid #3a57e8;">
+                </div>
+              </div>
+            </div>
+
+            <div *ngIf="productShowDateFields">
+              <div class="d-flex align-items-center gap-3 flex-wrap">
+
+                <div class="d-flex align-items-center mb-2">
+                  <label class="form-label mb-0 me-2 small text-muted">From:</label>
+                  <input type="date" class="form-control form-control-sm rounded-3" [(ngModel)]="fromDate"
+                    (change)="updateFrom($event)"
+                    style="color:black !important; width: 180px; border: 1px solid #3a57e8;">
+                </div>
+
+                <div class="d-flex align-items-center mb-2">
+                  <label class="form-label mb-0 me-2 small text-muted">To:</label>
+                  <input type="date" class="form-control form-control-sm rounded-3" [(ngModel)]="toDate"
+                    (change)="updateTo($event)"
+                    style="color:black !important; border: 1px solid #3a57e8; width: 180px ">
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div *ngIf="selectedProduct">
+        <!-- Row 1: Dynamic iframe based on selected bounce Rate  -->
+        <div class="row mb-4">
+          <div class="col-md-6  shadow-sm rounded-3 p-2 pb-0">
+            <!-- SME/PA Product -->
+            <div class="col  " *ngIf="selectedProduct">
+              <iframe [src]="TotalEventBounceRate1 | safeUrl" width="100%" height="300" frameborder="0"></iframe>
+            </div>
+          </div>
+          <div class="col-md-6  ">
+            <div class="shadow-sm rounded-3 p-2 pb-0">
+              <!-- Content for right column -->
+              <!-- SME/PA Product -->
+              <div class="col  " *ngIf="selectedProduct">
+                <div class="col-md-12  " style="text-align: right;">
+                </div>
+                <iframe [src]="smeUserDistributionAcrossPages1 | safeUrl" width="50%" height="300" frameborder="0">
+                </iframe>
+                <!-- Show table when toggle is on -->
+                <iframe [src]="smeUserDistributionAcrossPages2 | safeUrl" width="50%" height="300" frameborder="0">
+                </iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Row 3 : 3 columns layout -->
+        <div class="row mb-3">
+          <div class="col-md-4 mb-3">
+            <div class="shadow-sm rounded-3 p-2 pb-0">
+              <!-- SME/PA Product -->
+              <div class="col mb-3" *ngIf="selectedProduct">
+                <iframe [src]="AveragePageDuration | safeUrl" width="100%" height="300" frameborder="0">
+                </iframe>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-3">
+            <div class="shadow-sm rounded-3 p-2 pb-0">
+              <!-- SME/PA Product -->
+              <div class="col mb-3" *ngIf="selectedProduct">
+                <iframe [src]="ActiveUsers | safeUrl" width="100%" height="300" frameborder="0">
+                </iframe>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-3">
+            <div class="shadow-sm rounded-3 p-2 pb-0">
+              <!-- Content for right column -->
+              <!-- SME Product -->
+              <div class="col mb-3" *ngIf="selectedProduct">
+                <iframe [src]="topPages | safeUrl" width="100%" height="300" frameborder="0">
+                </iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Row : Two columns layout -->
+        <div class="row mb-3">
+          <div class="col-md-12 mb-3">
+            <div class="shadow-sm rounded-3 p-2 pb-0">
+              <!-- SME/PA Product -->
+              <div class="col mb-3" *ngIf="selectedProduct">
+                <iframe [src]="grafanaUrlBounceRate | safeUrl" width="50%" height="300" frameborder="0"></iframe>
+                <iframe [src]="totalEventBounceRate2 | safeUrl" width="50%" height="300" frameborder="0">
+                </iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!--  End selector row -->
+    </div>
+    
+    
+  </div>
+
+  <!-- Footer Section Start -->
+  <footer class="footer">
+    <div class="footer-body">
+      <ul class="left-panel list-inline mb-0 p-0">
+
+      </ul>
+      <div class="right-panel">
+        Yoorsense Web Analytics Platform V1.2025
+      </div>
+    </div>
+  </footer>
+  <!-- Footer Section End -->
+</main>
+
+
+<!-- Library Bundle Script -->
+<script src="../../../assets/js/core/libs.min.js"></script>
+
+<!-- External Library Bundle Script -->
+<script src="../../../assets/js/core/external.min.js"></script>
+
+<!-- Widgetchart Script -->
+<script src="../../../assets/js/charts/widgetcharts.js"></script>
+
+<!-- mapchart Script -->
+<script src="../../../assets/js/charts/vectore-chart.js"></script>
+<script src="../../../assets/js/charts/dashboard.js"></script>
+
+<!-- fslightbox Script -->
+<script src="../../../assets/js/plugins/fslightbox.js"></script>
+
+<!-- Settings Script -->
+<script src="../../../assets/js/plugins/setting.js"></script>
+
+<!-- Slider-tab Script -->
+<script src="../../../assets/js/plugins/slider-tabs.js"></script>
+
+<!-- Form Wizard Script -->
+<script src="../../../assets/js/plugins/form-wizard.js"></script>
+
+<!-- AOS Animation Plugin-->
+<script src="../../../assets/vendor/aos/dist/aos.js"></script>
+
+<!-- App Script -->
+<script src="../../../assets/js/hope-ui.js" defer></script>

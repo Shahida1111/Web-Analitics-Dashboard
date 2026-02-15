@@ -1,0 +1,23 @@
+/* You can add global styles to this file, and also import other style files */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+  background-color: #fff;
+}
+.avatar-70 {
+  height: 70px;
+  width: 70px;
+  min-width: 70px;
+  border-radius: 3.125rem;
+}
+.business-header {
+  position: absolute;
+  top: 11px;
+  left: 40px;
+  z-index: 2;
+}
+@import "assets/scss/custom.scss";
+@import "assets/scss/customizer.scss";
+@import "assets/scss/hope-ui.scss";
+@import "assets/scss/rtl.scss";
